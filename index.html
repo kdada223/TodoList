@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TO DO LIST</title>
+    <!-- Font Awesome CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <main>
+      <h1 class="title-Text">To Do List</h1>
+      <div>
+        <input type="text" placeholder="오늘의 할일은?" class="todo-Input" />
+        <label for=""></label>
+        <button class="todo-Add-Btn">+</button>
+      </div>
+      <section class="main-Detail">
+        <div class="detail-Box">
+          <div class="underBar"></div>
+          <div class="main-Text All">모두</div>
+          <div class="main-Text In-progress">진행중</div>
+          <div class="main-Text End">끝남</div>
+        </div>
+        <div class="todo-list-box"></div>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
